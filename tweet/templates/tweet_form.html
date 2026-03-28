@@ -1,0 +1,19 @@
+{% extends 'layout.html' %}
+{% block title %}
+Chai aou Django - Home
+{% endblock %}
+{% block content %}
+    <h1 class="text-center mt-4" >Welcome to ChaiHeadQ</h1>
+    <h2>
+        {% if form.instance.pk %}
+        Edit Tweet
+        {% else %}
+        Create Tweet
+        {% endif %}
+        <form  method="post" enctype="multipart/form-data" 
+        class="form"
+        {{ form.as_p }}
+        > </form>
+    </h2>
+    <p class="text-center">This is the home page.</p>
+{% endblock %}
